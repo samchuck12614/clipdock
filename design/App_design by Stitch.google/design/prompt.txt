@@ -1,0 +1,47 @@
+Build this multi-screen app with the following navigation flow.
+
+## Prototype Navigation Spec
+
+### Screens
+1. ClipDock - Download Video — Initial Screen
+2. ClipDock - Download Queue
+3. ClipDock - Download History
+4. ClipDock - Settings
+5. ClipDock - Download Playlist
+6. ClipDock - Download Video (Light Mode)
+
+### Navigation Flow
+- ClipDock - Download Video:
+  - Element (xpath: `//aside//nav//a[@data-path='queue']`) → ClipDock - Download Queue (none transition)
+  - Element (xpath: `//aside//nav//a[@data-path='history']`) → ClipDock - Download History (none transition)
+  - Element (xpath: `//aside//nav//a[@data-path='settings']`) → ClipDock - Settings (none transition)
+  - Element (xpath: `//aside//div[contains(., 'Dark Mode')]//div[contains(@class, 'rounded-full')]`) → ClipDock - Download Video (Light Mode) (none transition)
+  - Element (xpath: `//button[@id='fetch-btn']`) → ClipDock - Download Playlist (push transition)
+- ClipDock - Download Queue:
+  - Element (xpath: `//aside//nav//a[@data-path='download']`) → ClipDock - Download Video (none transition)
+  - Element (xpath: `//aside//nav//a[@data-path='history']`) → ClipDock - Download History (none transition)
+  - Element (xpath: `//aside//nav//a[@data-path='settings']`) → ClipDock - Settings (none transition)
+- ClipDock - Settings:
+  - Element (xpath: `//aside//nav//a[contains(@data-path, 'download-video') or contains(@data-path, 'download')]`) → ClipDock - Download Video (none transition)
+  - Element (xpath: `//aside//nav//a[contains(@data-path, 'download-queue') or contains(@data-path, 'queue')]`) → ClipDock - Download Queue (none transition)
+  - Element (xpath: `//aside//nav//a[contains(@data-path, 'download-history') or contains(@data-path, 'history')]`) → ClipDock - Download History (none transition)
+  - Element (xpath: `//input[@name='theme-mode' and @value='light']/parent::label`) → ClipDock - Download Video (Light Mode) (none transition)
+- ClipDock - Download Video (Light Mode):
+  - Element (xpath: `//aside//nav//a[@data-path='queue']`) → ClipDock - Download Queue (none transition)
+  - Element (xpath: `//aside//nav//a[@data-path='history']`) → ClipDock - Download History (none transition)
+  - Element (xpath: `//aside//nav//a[@data-path='settings']`) → ClipDock - Settings (none transition)
+  - Element (xpath: `//aside//div[contains(., 'Light Mode')]//div[contains(@class, 'rounded-full')]`) → ClipDock - Download Video (none transition)
+  - Element (xpath: `//button[@id='fetch-btn']`) → ClipDock - Download Playlist (push transition)
+- ClipDock - Download History:
+  - Element (xpath: `//aside//nav//a[contains(@data-path, 'download-video') or contains(@data-path, 'download')]`) → ClipDock - Download Video (none transition)
+  - Element (xpath: `//aside//nav//a[contains(@data-path, 'download-queue') or contains(@data-path, 'queue')]`) → ClipDock - Download Queue (none transition)
+  - Element (xpath: `//aside//nav//a[contains(@data-path, 'settings')]`) → ClipDock - Settings (none transition)
+  - Element (xpath: `//div[@id='emptyStateContainer']//a[contains(., 'Paste a Link to Download')]`) → ClipDock - Download Video (push_back transition)
+- ClipDock - Download Playlist:
+  - Element (xpath: `//aside//nav//a[@data-path='download']`) → ClipDock - Download Video (push_back transition)
+  - Element (xpath: `//aside//nav//a[@data-path='queue']`) → ClipDock - Download Queue (none transition)
+  - Element (xpath: `//aside//nav//a[@data-path='history']`) → ClipDock - Download History (none transition)
+  - Element (xpath: `//aside//nav//a[@data-path='settings']`) → ClipDock - Settings (none transition)
+  - Element (xpath: `//footer//button[contains(., 'Download Selected')]`) → ClipDock - Download Queue (push transition)
+
+Make sure the screen are connected as defined in the navigation flow.

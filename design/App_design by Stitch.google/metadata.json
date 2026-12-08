@@ -1,0 +1,6 @@
+{
+  "name": "ClipDock",
+  "description": "Desktop video and audio downloader with batch playlist ingestion, live concurrent queue management, local download history, and customizable engine preferences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

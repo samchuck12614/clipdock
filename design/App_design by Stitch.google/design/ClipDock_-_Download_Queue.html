@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;family=Outfit:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-secondary-fixed-variant":"#003ea8","inverse-on-surface":"#283044","surface-bright":"#31394d","on-primary-fixed":"#23005c","secondary-container":"#0053db","surface-container-high":"#222a3d","tertiary":"#ffb869","on-tertiary-container":"#3f2300","surface-dim":"#0b1326","on-tertiary":"#482900","primary-fixed-dim":"#d0bcff","surface-container-highest":"#2d3449","outline-variant":"#494454","surface":"#0b1326","secondary-fixed":"#dbe1ff","on-primary":"#3c0091","surface-container":"#171f33","primary-fixed":"#e9ddff","on-primary-fixed-variant":"#5516be","error":"#ffb4ab","on-secondary-container":"#cdd7ff","tertiary-fixed-dim":"#ffb869","on-secondary-fixed":"#00174b","on-background":"#dae2fd","secondary":"#b4c5ff","surface-container-low":"#131b2e","primary-container":"#a078ff","inverse-primary":"#6d3bd7","on-surface":"#dae2fd","surface-tint":"#d0bcff","on-tertiary-fixed-variant":"#673d00","background":"#0b1326","primary":"#d0bcff","outline":"#958ea0","on-secondary":"#002a78","on-tertiary-fixed":"#2c1700","on-primary-container":"#340080","on-error-container":"#ffdad6","error-container":"#93000a","surface-variant":"#2d3449","on-error":"#690005","surface-container-lowest":"#060e20","inverse-surface":"#dae2fd","tertiary-container":"#ca801e","secondary-fixed-dim":"#b4c5ff","tertiary-fixed":"#ffdcbb","on-surface-variant":"#cbc3d7"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"gutter-lg":"1.5rem","space-xl":"2rem",gutter:"1rem",margin:"1.5rem","space-md":"1rem","margin-sm":"1rem","space-lg":"1.5rem","space-xs":"0.25rem","space-sm":"0.5rem"},fontFamily:{"headline-sm":["Outfit"],"headline-xl":["Outfit"],"body-lg":["Geist"],"label-md":["Geist"],"label-sm":["Geist"],"headline-md":["Outfit"],"code-sm":["Geist"],"body-sm":["Geist"],"body-md":["Geist"],"headline-lg":["Outfit"]},fontSize:{"headline-sm":["16px",{lineHeight:"24px",fontWeight:"500"}],"headline-xl":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"600"}],"body-lg":["16px",{lineHeight:"24px",fontWeight:"400"}],"label-md":["13px",{lineHeight:"18px",letterSpacing:"0.01em",fontWeight:"500"}],"label-sm":["11px",{lineHeight:"14px",letterSpacing:"0.02em",fontWeight:"500"}],"headline-md":["20px",{lineHeight:"28px",letterSpacing:"-0.01em",fontWeight:"500"}],"code-sm":["12px",{lineHeight:"16px",fontWeight:"400"}],"body-sm":["12px",{lineHeight:"16px",fontWeight:"400"}],"body-md":["14px",{lineHeight:"20px",fontWeight:"400"}],"headline-lg":["24px",{lineHeight:"32px",letterSpacing:"-0.015em",fontWeight:"600"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface select-none"><header class="fixed top-0 left-0 right-0 h-10 bg-surface-container-lowest/80 backdrop-blur-xl z-50 flex items-center justify-between px-space-md select-none"><div class="flex items-center gap-space-sm"><img alt="ClipDock App Icon" class="h-4 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrC1RB-UFtMvlvXsCd5VB7IUJn2FpoXItMJWFpPGCzp_GqsF9mfUhPDnOOeN9jNhR439odjFp-fASVob7GQARDtiwsm50DK8GINKLkC4MwQW4SMllLEadrHTR_tUy9Cn_fVo-uHBSUW3uwh_582vXidRrVeQh0VlXUmo3FXwiQN3C8ZjHgojMjD7k4GbgxSWxRYm1-P0gE0_vf09LcOoX-MEtXM9fvCMi6lg4aTUtpBW"/><span class="font-label-sm text-label-sm text-on-surface-variant font-medium tracking-tight">ClipDock — Video Downloader</span></div><div class="flex items-center gap-space-md"><div class="w-6 h-6 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[14px]">person</span></div><div class="flex items-center"><button aria-label="Minimize" class="h-10 w-11 flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[16px]">remove</span></button><button aria-label="Maximize" class="h-10 w-11 flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[14px]">check_box_outline_blank</span></button><button aria-label="Close" class="h-10 w-11 flex items-center justify-center text-on-surface-variant hover:bg-error hover:text-on-error transition-colors" type="button"><span class="material-symbols-outlined text-[16px]">close</span></button></div></div></header><aside class="fixed left-0 top-10 bottom-0 w-60 bg-surface-container-low/85 backdrop-blur-2xl z-40 flex flex-col justify-between p-space-md shadow-[0_1px_8px_rgba(0,0,0,0.2)]"><div class="flex flex-col gap-space-lg"><div class="flex items-center gap-space-sm px-space-xs"><img alt="ClipDock App Icon" class="h-9 w-9 object-contain rounded-lg" src="https://lh3.googleusercontent.com/aida/ALJJyrC1RB-UFtMvlvXsCd5VB7IUJn2FpoXItMJWFpPGCzp_GqsF9mfUhPDnOOeN9jNhR439odjFp-fASVob7GQARDtiwsm50DK8GINKLkC4MwQW4SMllLEadrHTR_tUy9Cn_fVo-uHBSUW3uwh_582vXidRrVeQh0VlXUmo3FXwiQN3C8ZjHgojMjD7k4GbgxSWxRYm1-P0gE0_vf09LcOoX-MEtXM9fvCMi6lg4aTUtpBW"/><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm font-semibold tracking-tight text-on-surface">ClipDock</span><span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-surface-container-highest text-primary font-semibold">PRO</span></div></div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-gradient-to-r from-primary-container to-secondary-container text-on-primary font-semibold shadow-[0_0_16px_rgba(160,120,255,0.35)]"><a class="flex items-center justify-between px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="download" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">download</span><span class="font-label-md text-label-md">Download</span></div><span class="w-1.5 h-1.5 rounded-full bg-primary opacity-0 group-hover:opacity-100 transition-opacity"></span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="queue" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">hourglass_empty</span><span class="font-label-md text-label-md">Queue</span></div><span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container-highest text-primary font-medium">2</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="history" href="#"><span class="material-symbols-outlined text-[20px]">history</span><span class="font-label-md text-label-md">History</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span class="font-label-md text-label-md">Settings</span></a></nav></div><div class="flex flex-col gap-space-md pt-space-md"><div class="flex items-center justify-between px-space-xs py-space-xs rounded-lg bg-surface-container"><span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">dark_mode</span>Dark Mode</span><div class="w-8 h-4 rounded-full bg-primary-container flex items-center p-0.5 justify-end"><div class="w-3 h-3 rounded-full bg-on-primary-container shadow-sm"></div></div></div><div class="flex items-center justify-between px-space-xs text-on-surface-variant"><span class="font-code-sm text-code-sm">v1.0.0</span><span class="font-label-sm text-label-sm opacity-60">by Sam</span></div></div></aside><div class="pl-60"><main class="min-h-screen pt-10 bg-surface px-space-lg pb-space-lg w-full"><div class="flex flex-col w-full">
+<!-- Interactive Script to sync Sidebar State -->
+<script>
+    (function syncNavigation() {
+      const activeClasses = "bg-gradient-to-r from-primary-container to-secondary-container text-on-primary font-semibold shadow-[0_0_16px_rgba(160,120,255,0.35)]";
+      const navLinks = document.querySelectorAll('aside nav a');
+      navLinks.forEach(link => {
+        const path = link.getAttribute('data-path');
+        if (path === 'queue') {
+          link.className = `flex items-center justify-between px-space-md py-space-sm rounded-xl transition-all ${activeClasses}`;
+          const badge = link.querySelector('span:last-child');
+          if (badge) {
+            badge.className = "font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container-lowest/40 text-on-primary font-semibold";
+          }
+        } else {
+          link.className = "flex items-center justify-between px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all";
+          const badge = link.querySelector('span:last-child');
+          if (badge && !badge.classList.contains('material-symbols-outlined')) {
+            badge.className = "font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container-highest text-primary font-medium";
+          }
+        }
+      });
+    })();
+  </script>
+<!-- Ambient Light Backdrops (Contained) -->
+<div class="relative w-full">
+<div class="absolute -top-12 left-1/4 w-96 h-64 bg-primary-container/15 rounded-full blur-[100px] pointer-events-none -z-10"></div>
+<div class="absolute top-48 right-10 w-80 h-72 bg-secondary-container/10 rounded-full blur-[90px] pointer-events-none -z-10"></div>
+<!-- Header & Action Bar -->
+<header class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md mb-space-lg">
+<div class="flex flex-col gap-space-xs">
+<div class="flex flex-wrap items-center gap-space-sm">
+<h1 class="font-headline-xl text-headline-xl text-on-surface font-semibold tracking-tight">Download Queue</h1>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-highest/80 text-primary font-label-sm text-label-sm font-medium backdrop-blur-md shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+            3 Active • 1 Completed
+          </span>
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container-high text-on-surface font-code-sm text-code-sm shadow-inner">
+<span class="text-tertiary">⚡</span>
+<span class="font-semibold text-on-surface">14.8 MB/s</span>
+<span class="text-on-surface-variant text-[11px]">Total Speed</span>
+</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Manage active downloads, bandwidth allocation, and priority ordering.
+        </p>
+</div>
+<!-- Action Buttons -->
+<div class="flex items-center gap-space-xs self-start lg:self-auto">
+<button aria-label="Pause all active downloads" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-surface-container/70 hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-all backdrop-blur-md shadow-sm active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px] text-tertiary">pause_circle</span>
+<span>Pause All</span>
+</button>
+<button aria-label="Resume all downloads" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-surface-container/70 hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-all backdrop-blur-md shadow-sm active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">play_circle</span>
+<span>Resume All</span>
+</button>
+<button aria-label="Clear finished items" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-surface-container/40 hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px]">playlist_remove</span>
+<span>Clear Completed</span>
+</button>
+</div>
+</header>
+<!-- Download Items List -->
+<main class="flex flex-col gap-space-md">
+<!-- ITEM 1: DOWNLOADING (ACTIVE) -->
+<article class="group relative rounded-2xl bg-surface-container-low/85 backdrop-blur-2xl p-space-md shadow-[0_8px_24px_rgba(0,0,0,0.3)] transition-all hover:bg-surface-container/90">
+<div class="flex flex-col md:flex-row items-start md:items-center gap-space-md">
+<!-- Thumbnail & Overlay Tags -->
+<div class="relative w-full md:w-56 h-32 flex-shrink-0 rounded-xl overflow-hidden bg-surface-container-lowest shadow-md">
+<img alt="Cyberpunk 2077 Night City Walkthrough Video Thumbnail" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAouHW-9mQN_4NvmbXKacgux2O7kTVQHvDuiC_EgTGvVk4AtXeiRgMh9ygJQhBLXphRJFZNqgZfdUtW4mQxL-nx5zEfCjVF4a6Ydc8iRhNEppdSUOuFie2kUSpuavWzBbzO71024yf0VwcwucWSqSH6FT1X6gQ3RXUVpP8bL--6a7L1RNs9KBkK2cLyzt-tw4_A4ik6qxqfMqlu3XA9Ed-oDmK2fHpt5ZuVmJGMLHE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim/80 via-transparent to-transparent"></div>
+<div class="absolute top-2 left-2 flex items-center gap-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-lowest/80 backdrop-blur-sm text-primary font-label-sm text-label-sm font-semibold tracking-wider">
+                4K 60fps
+              </span>
+</div>
+<div class="absolute bottom-2 right-2 px-1.5 py-0.5 rounded bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface font-code-sm text-code-sm font-medium">
+              28:45
+            </div>
+<!-- Pulsing active indicator -->
+<div class="absolute bottom-2 left-2 flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-primary-container/80 text-on-primary font-label-sm text-label-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-on-primary animate-ping"></span>
+<span>DL</span>
+</div>
+</div>
+<!-- Details & Progress Body -->
+<div class="flex-1 min-w-0 w-full flex flex-col gap-2">
+<!-- Header Row: Title & Format Chips -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-error-container text-error font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">smart_display</span>
+<span>YouTube</span>
+</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+                  MP4 2160p
+                </span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-code-sm text-code-sm">
+                  AV1 / Opus
+                </span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold truncate hover:text-primary transition-colors cursor-pointer" title="Cyberpunk 2077 Night City Walkthrough — 4K HDR Ray Tracing Max Settings">
+                Cyberpunk 2077 Night City Walkthrough — 4K HDR Ray Tracing Max Settings
+              </h2>
+</div>
+<!-- Custom Progress Bar -->
+<div class="w-full flex flex-col gap-1.5 pt-1">
+<div class="relative w-full h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full rounded-full bg-gradient-to-r from-primary-container via-primary to-secondary-container shadow-[0_0_12px_rgba(160,120,255,0.6)]" style="width: 68%;"></div>
+</div>
+<!-- Telemetry Metrics Row -->
+<div class="flex flex-wrap items-center justify-between text-on-surface-variant font-body-sm text-body-sm gap-2">
+<div class="flex items-center gap-3">
+<span class="font-semibold text-primary">68%</span>
+<span class="font-code-sm text-code-sm text-on-surface">2.85 GB <span class="text-on-surface-variant">/ 4.19 GB</span></span>
+<span class="hidden sm:inline-flex items-center gap-1 text-secondary font-code-sm text-code-sm">
+<span class="material-symbols-outlined text-[14px] animate-bounce">arrow_downward</span>
+                    11.4 MB/s
+                  </span>
+</div>
+<div class="flex items-center gap-2 font-code-sm text-code-sm">
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant">schedule</span>
+<span>2m 14s remaining</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Inline Control Action Bar -->
+<div class="flex md:flex-col items-center justify-end gap-1.5 w-full md:w-auto pt-2 md:pt-0">
+<button aria-label="Pause Download" class="w-9 h-9 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface flex items-center justify-center transition-all active:scale-95 shadow-sm" title="Pause Download" type="button">
+<span class="material-symbols-outlined text-[18px]">pause</span>
+</button>
+<button aria-label="Cancel Download" class="w-9 h-9 rounded-xl bg-surface-container/60 hover:bg-error-container hover:text-error text-on-surface-variant flex items-center justify-center transition-all active:scale-95" title="Cancel Download" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+<button aria-label="Download Options" class="w-9 h-9 rounded-xl bg-surface-container/40 hover:bg-surface-container text-on-surface-variant hover:text-on-surface flex items-center justify-center transition-all active:scale-95" title="More Options" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+</article>
+<!-- ITEM 2: PAUSED -->
+<article class="group relative rounded-2xl bg-surface-container-low/85 backdrop-blur-2xl p-space-md shadow-[0_8px_24px_rgba(0,0,0,0.2)] transition-all hover:bg-surface-container/90">
+<div class="flex flex-col md:flex-row items-start md:items-center gap-space-md">
+<!-- Thumbnail & Overlay Tags -->
+<div class="relative w-full md:w-56 h-32 flex-shrink-0 rounded-xl overflow-hidden bg-surface-container-lowest shadow-md opacity-85 group-hover:opacity-100 transition-opacity">
+<img alt="The Deep Dive Podcast Episode Setup Thumbnail" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCK_6qHUA0sc5W_JF7ILrKUgb6PcjXWA7Xf33W4pXow9A5oBzXHvzO2YVMU_YBQWpknnkFr9d_k1ZlEnakFo6I4F97kEdz1Hm0A7dqCYqi3PUbXofemXh2BA2DL4C_Yg8DaGN7KbJ4sED9B3EDGzDGzQPov9OGkKYSJzS3pmMm1gnW4teFKyeLgBNL4YLwDgzrwm4JyfekNe1XD08G9dYF9Q4QxYmTLXCnHHYesJKs"/>
+<div class="absolute inset-0 bg-surface-dim/40"></div>
+<div class="absolute top-2 left-2 flex items-center gap-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-lowest/80 backdrop-blur-sm text-secondary font-label-sm text-label-sm font-semibold">
+                1080p
+              </span>
+</div>
+<div class="absolute bottom-2 right-2 px-1.5 py-0.5 rounded bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface font-code-sm text-code-sm font-medium">
+              1:12:30
+            </div>
+<!-- Paused overlay badge -->
+<div class="absolute inset-0 m-auto w-10 h-10 rounded-full bg-surface-container-highest/80 backdrop-blur-md flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[20px]">pause</span>
+</div>
+</div>
+<!-- Details & Progress Body -->
+<div class="flex-1 min-w-0 w-full flex flex-col gap-2">
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-secondary-container/40 text-secondary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">play_circle</span>
+<span>Vimeo</span>
+</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+                  MP4 1080p
+                </span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-code-sm text-code-sm">
+                  AAC 320kbps
+                </span>
+<span class="px-2 py-0.5 rounded bg-tertiary-container/30 text-tertiary font-label-sm text-label-sm font-semibold">
+                  Paused
+                </span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold truncate hover:text-primary transition-colors cursor-pointer" title="The Deep Dive Podcast #42 — Artificial Intelligence &amp; Future of Creativity">
+                The Deep Dive Podcast #42 — Artificial Intelligence &amp; Future of Creativity
+              </h2>
+</div>
+<!-- Progress Bar (Paused/Amber state) -->
+<div class="w-full flex flex-col gap-1.5 pt-1">
+<div class="relative w-full h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full rounded-full bg-tertiary/70" style="width: 42%;"></div>
+</div>
+<!-- Telemetry Metrics Row -->
+<div class="flex flex-wrap items-center justify-between text-on-surface-variant font-body-sm text-body-sm gap-2">
+<div class="flex items-center gap-3">
+<span class="font-semibold text-tertiary">42%</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">612 MB / 1.45 GB</span>
+<span class="text-on-surface-variant font-code-sm text-code-sm">0 KB/s (Paused)</span>
+</div>
+<div class="flex items-center gap-1.5 font-code-sm text-code-sm text-tertiary">
+<span class="material-symbols-outlined text-[14px]">pause_circle</span>
+<span>Download suspended</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Controls -->
+<div class="flex md:flex-col items-center justify-end gap-1.5 w-full md:w-auto pt-2 md:pt-0">
+<button aria-label="Resume Download" class="inline-flex items-center justify-center gap-1 px-3 py-1.5 rounded-xl bg-gradient-to-r from-primary-container to-secondary-container text-on-primary font-label-md text-label-md font-semibold transition-all active:scale-95 shadow-[0_0_12px_rgba(160,120,255,0.35)]" title="Resume Download" type="button">
+<span class="material-symbols-outlined text-[16px]">play_arrow</span>
+<span class="hidden md:inline text-[12px]">Resume</span>
+</button>
+<button aria-label="Cancel Download" class="w-9 h-9 rounded-xl bg-surface-container/60 hover:bg-error-container hover:text-error text-on-surface-variant flex items-center justify-center transition-all active:scale-95" title="Cancel Download" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+</article>
+<!-- ITEM 3: QUEUED (WAITING) -->
+<article class="group relative rounded-2xl bg-surface-container-low/85 backdrop-blur-2xl p-space-md shadow-[0_8px_24px_rgba(0,0,0,0.2)] transition-all hover:bg-surface-container/90">
+<div class="flex flex-col md:flex-row items-start md:items-center gap-space-md">
+<!-- Thumbnail & Overlay Tags -->
+<div class="relative w-full md:w-56 h-32 flex-shrink-0 rounded-xl overflow-hidden bg-surface-container-lowest shadow-md opacity-75 group-hover:opacity-90 transition-opacity">
+<img alt="Lofi Hip Hop Beats Anime Girl Study Thumbnail" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBxa0DbUidJf2z4ntgRqRe-lY3wY1y6R8O6wUAYuJOUnviKC2g1hEyzxEYZ0XiGfvusj_I-9PEdpGhzvOs1Nevomw1SHMS9Ye4D0uJ5Uw-2HUUm1xynOZrT8Ac-GpaX-IUNqRIDGPhBWdx460b2Jo4dqzi8ic7OuaURZzJpBZ1wGJKAJzSMWgkoh0XXNf9dIyFZsQuXEjz6TrLlsSONCRzSTqZihLZJwYusYJjosQ"/>
+<div class="absolute inset-0 bg-surface-dim/50"></div>
+<div class="absolute top-2 left-2 flex items-center gap-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-lowest/80 backdrop-blur-sm text-tertiary-fixed-dim font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">music_note</span>
+                Audio
+              </span>
+</div>
+<div class="absolute bottom-2 right-2 px-1.5 py-0.5 rounded bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface font-code-sm text-code-sm font-medium">
+              3:45:10
+            </div>
+<!-- Position Chip in Queue -->
+<div class="absolute inset-0 m-auto w-10 h-10 rounded-full bg-surface-container-highest/80 backdrop-blur-md flex items-center justify-center text-on-surface-variant font-headline-sm text-headline-sm font-bold">
+              #1
+            </div>
+</div>
+<!-- Details & Progress Body -->
+<div class="flex-1 min-w-0 w-full flex flex-col gap-2">
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-error-container/60 text-error font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">smart_display</span>
+<span>YouTube</span>
+</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+                  MP3 320kbps Audio
+                </span>
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+                  Normal Priority
+                </span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold truncate hover:text-primary transition-colors cursor-pointer" title="Lofi Hip Hop Radio — Beats to Relax/Study to [Full Album Stream]">
+                Lofi Hip Hop Radio — Beats to Relax/Study to [Full Album Stream]
+              </h2>
+</div>
+<!-- Progress Bar (Indeterminate idle queue state) -->
+<div class="w-full flex flex-col gap-1.5 pt-1">
+<div class="relative w-full h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full rounded-full bg-surface-variant" style="width: 0%;"></div>
+</div>
+<!-- Telemetry Metrics Row -->
+<div class="flex flex-wrap items-center justify-between text-on-surface-variant font-body-sm text-body-sm gap-2">
+<div class="flex items-center gap-2">
+<span class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[14px] animate-spin">sync</span>
+                    Waiting in queue (#1)...
+                  </span>
+</div>
+<div class="flex items-center gap-3 font-code-sm text-code-sm text-on-surface-variant">
+<span>Est. Size: 512 MB</span>
+<span class="text-outline-variant">•</span>
+<span>Slots: 1/2 Busy</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Controls -->
+<div class="flex md:flex-col items-center justify-end gap-1.5 w-full md:w-auto pt-2 md:pt-0">
+<button aria-label="Start this download now" class="inline-flex items-center justify-center gap-1 px-3 py-1.5 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-all active:scale-95 shadow-sm" title="Force Start Download" type="button">
+<span class="material-symbols-outlined text-[16px] text-primary">play_arrow</span>
+<span class="hidden md:inline text-[12px]">Start Now</span>
+</button>
+<button aria-label="Remove item from queue" class="w-9 h-9 rounded-xl bg-surface-container/60 hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface flex items-center justify-center transition-all active:scale-95" title="Remove from Queue" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</article>
+<!-- ITEM 4: COMPLETED -->
+<article class="group relative rounded-2xl bg-surface-container-low/85 backdrop-blur-2xl p-space-md shadow-[0_8px_24px_rgba(0,0,0,0.2)] transition-all hover:bg-surface-container/90">
+<div class="flex flex-col md:flex-row items-start md:items-center gap-space-md">
+<!-- Thumbnail & Overlay Tags -->
+<div class="relative w-full md:w-56 h-32 flex-shrink-0 rounded-xl overflow-hidden bg-surface-container-lowest shadow-md">
+<img alt="Aurora Borealis 4K Nature Video Thumbnail" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrAVz1ILfzsSEJsVzmSscoHpSk1AKQziGPDJSe7XMdDna2Ot4-qW0Vvx5F0PrHULoKar-QStOI-Ea76q2phW3g4OcNyzJmou4a1p08dMr9TNSza6GzPROu7bLix0hFjokXR8ocKAnIjHRGMgwbFIwq8vZlRrQTHpm6RZpHELCLklPnrW5LqUNsmPoGXSZZqB_DVluaErIBd5nNf6_s_EQ8ZL2BSzDrUdDz8mWWaDOqOx"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim/80 via-transparent to-transparent"></div>
+<div class="absolute top-2 left-2 flex items-center gap-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-lowest/80 backdrop-blur-sm text-secondary font-label-sm text-label-sm font-semibold">
+                4K HDR
+              </span>
+</div>
+<div class="absolute bottom-2 right-2 px-1.5 py-0.5 rounded bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface font-code-sm text-code-sm font-medium">
+              14:28
+            </div>
+<!-- Completed Checkmark Badge Overlay -->
+<div class="absolute bottom-2 left-2 flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed-dim/20 backdrop-blur-md text-secondary font-label-sm text-label-sm font-semibold shadow-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>100%</span>
+</div>
+</div>
+<!-- Details & Progress Body -->
+<div class="flex-1 min-w-0 w-full flex flex-col gap-2">
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-error-container/80 text-error font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">smart_display</span>
+<span>YouTube</span>
+</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+                  MP4 2160p
+                </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-surface-container text-secondary font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                  Completed Today, 2:41 PM
+                </span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold truncate hover:text-primary transition-colors cursor-pointer" title="Aurora Borealis &amp; Alpine Lakes 4K HDR — Cinematic Relaxing Nature Film">
+                Aurora Borealis &amp; Alpine Lakes 4K HDR — Cinematic Relaxing Nature Film
+              </h2>
+</div>
+<!-- Complete Green/Teal Bar -->
+<div class="w-full flex flex-col gap-1.5 pt-1">
+<div class="relative w-full h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full rounded-full bg-secondary" style="width: 100%;"></div>
+</div>
+<!-- Completion Metadata & Path -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between text-on-surface-variant font-body-sm text-body-sm gap-1.5">
+<div class="flex items-center gap-2">
+<span class="font-code-sm text-code-sm text-on-surface font-medium">1.42 GB</span>
+<span class="text-outline-variant">•</span>
+<span class="text-on-surface-variant font-code-sm text-code-sm">Downloaded in 1m 58s (Avg. 12.3 MB/s)</span>
+</div>
+<div class="flex items-center gap-1 font-code-sm text-code-sm text-on-surface-variant/80 truncate max-w-xs" title="C:\Users\Sam\Downloads\ClipDock\Aurora_Borealis_4K.mp4">
+<span class="material-symbols-outlined text-[14px]">folder</span>
+<span class="truncate">...\ClipDock\Aurora_Borealis_4K.mp4</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Finished Actions Bar -->
+<div class="flex md:flex-col items-center justify-end gap-1.5 w-full md:w-auto pt-2 md:pt-0">
+<button aria-label="Play downloaded video file" class="inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl bg-surface-container-high hover:bg-primary hover:text-on-primary text-on-surface font-label-md text-label-md font-semibold transition-all active:scale-95 shadow-sm" title="Open Video File" type="button">
+<span class="material-symbols-outlined text-[16px]">play_circle</span>
+<span class="hidden md:inline text-[12px]">Open File</span>
+</button>
+<div class="flex items-center gap-1">
+<button aria-label="Open download folder" class="w-9 h-9 rounded-xl bg-surface-container/60 hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface flex items-center justify-center transition-all active:scale-95" title="Reveal in File Explorer" type="button">
+<span class="material-symbols-outlined text-[18px]">folder_open</span>
+</button>
+<button aria-label="Remove from finished queue" class="w-9 h-9 rounded-xl bg-surface-container/40 hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface flex items-center justify-center transition-all active:scale-95" title="Remove Entry" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+</main>
+<!-- Bottom Telemetry & Status Ribbon -->
+<footer class="mt-space-lg pt-space-md border-t-0 flex flex-col md:flex-row items-center justify-between gap-space-sm px-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-space-md flex-wrap">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">hard_drive</span>
+<span>Disk Space: <strong class="text-on-surface font-code-sm text-code-sm">482 GB Free</strong> of 1 TB</span>
+</div>
+<span class="text-outline-variant">•</span>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">wifi</span>
+<span>Network: <strong class="text-on-surface font-code-sm text-code-sm">Fiber 500Mbps</strong> (Auto-allocated)</span>
+</div>
+<span class="text-outline-variant">•</span>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary">tune</span>
+<span>Max Concurrent: <strong class="text-on-surface font-code-sm text-code-sm">2 Downloads</strong></span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm text-right">
+<span>ClipDock Desktop v1.0.0</span>
+<span class="text-outline-variant">•</span>
+<span class="opacity-70">Crafted with precision by Sam</span>
+</div>
+</footer>
+</div>
+</div></main></div></body></html>
