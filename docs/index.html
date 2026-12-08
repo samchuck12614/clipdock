@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClipDock — Multi-Platform Desktop Video Downloader</title>
+  <link rel="icon" href="assets/clipdock.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b1326;
+      --surface: #171f33;
+      --surface-elevated: #1e293b;
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --purple: #8b5cf6;
+      --blue: #2563eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Inter", "Segoe UI", sans-serif;
+      background: radial-gradient(circle at 20% 0%, rgba(139, 92, 246, 0.18), transparent 45%),
+                  radial-gradient(circle at 85% 20%, rgba(37, 99, 235, 0.16), transparent 40%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 28px 24px 56px;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 56px;
+    }
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: "Poppins", "Segoe UI", sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .nav-brand img { width: 32px; height: 32px; }
+    .nav-links { display: flex; gap: 20px; align-items: center; }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: color 0.15s ease;
+    }
+    .nav-links a:hover { color: var(--text); }
+    .hero {
+      text-align: center;
+      padding: 40px 24px 48px;
+      background: rgba(23, 31, 51, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      backdrop-filter: blur(18px);
+      margin-bottom: 48px;
+    }
+    .hero-logo {
+      max-width: 400px;
+      width: 100%;
+      height: auto;
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-family: "Poppins", "Segoe UI", sans-serif;
+      font-size: clamp(28px, 4vw, 42px);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+    .hero p {
+      color: var(--muted);
+      max-width: 660px;
+      margin: 0 auto 28px;
+      font-size: 16px;
+    }
+    .cta-row {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 28px;
+      border-radius: 12px;
+      background: linear-gradient(90deg, var(--purple), var(--blue));
+      color: #fff;
+      font-family: "Poppins", "Segoe UI", sans-serif;
+      font-weight: 600;
+      font-size: 15px;
+      text-decoration: none;
+      box-shadow: 0 10px 28px rgba(139, 92, 246, 0.35);
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+    .btn-primary:hover { transform: translateY(-1px); filter: brightness(1.08); }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      padding: 13px 22px;
+      border-radius: 12px;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-weight: 500;
+      font-size: 14px;
+      text-decoration: none;
+    }
+    .btn-secondary:hover { background: #28354d; }
+    .platforms {
+      margin-top: 24px;
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .chip {
+      font-size: 12px;
+      font-weight: 500;
+      color: #cbd5e1;
+      background: rgba(34, 42, 61, 0.9);
+      border: 1px solid var(--border);
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+    .section-title {
+      font-family: "Poppins", "Segoe UI", sans-serif;
+      font-size: 24px;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-bottom: 48px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+    }
+    .card h3 {
+      font-family: "Poppins", "Segoe UI", sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #e2e8f0;
+    }
+    .card p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .legal {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 22px;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 32px;
+    }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a class="nav-brand" href="#">
+        <img src="assets/clipdock-icon.svg" alt="ClipDock" />
+        <span>ClipDock</span>
+      </a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="https://github.com/sam/clipdock">GitHub</a>
+        <a href="https://github.com/sam/clipdock/releases/latest">Releases</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <img class="hero-logo" src="assets/clipdock-logo-with-name.png" alt="ClipDock Logo" />
+      <h1>Download Video &amp; Audio Effortlessly on Windows</h1>
+      <p>
+        A fast, Fluent Windows 11 desktop downloader powered by yt-dlp and FFmpeg —
+        with 4K merging, MP3 extraction, playlists, and a self-healing auto-updater.
+      </p>
+      <div class="cta-row">
+        <a class="btn-primary" href="https://github.com/sam/clipdock/releases/latest">
+          Download ClipDock for Windows
+        </a>
+        <a class="btn-secondary" href="https://github.com/sam/clipdock#installation">
+          View Source &amp; Docs
+        </a>
+      </div>
+      <div class="platforms">
+        <span class="chip">YouTube</span>
+        <span class="chip">TikTok</span>
+        <span class="chip">Instagram</span>
+        <span class="chip">Facebook</span>
+        <span class="chip">Twitter / X</span>
+        <span class="chip">Reddit</span>
+        <span class="chip">Vimeo</span>
+        <span class="chip">1,000+ More Sites</span>
+      </div>
+    </section>
+
+    <h2 class="section-title" id="features">Built for Speed &amp; Reliability</h2>
+    <section class="grid">
+      <article class="card">
+        <h3>4K HDR &amp; MP3 Extraction</h3>
+        <p>Merge best video + audio streams automatically with FFmpeg from 360p up to 4K, or extract crisp 192 / 320 kbps MP3 audio with embedded thumbnails and subtitles.</p>
+      </article>
+      <article class="card">
+        <h3>Self-Healing Engine</h3>
+        <p>yt-dlp stays outside the executable in %APPDATA%/ClipDock/engine, updates in the background, verifies with a self-test, and rolls back automatically on failure.</p>
+      </article>
+      <article class="card">
+        <h3>Playlists &amp; Concurrent Queue</h3>
+        <p>Inspect full playlists with a Select All checklist, queue batch links, and pause, resume, cancel, or retry concurrent downloads without freezing the UI.</p>
+      </article>
+      <article class="card">
+        <h3>Clipboard &amp; History</h3>
+        <p>Instant clipboard link detection, drag-and-drop URLs, Windows 11 Dark/Light Fluent themes, system tray alerts, and a searchable SQLite download history.</p>
+      </article>
+    </section>
+
+    <div class="legal">
+      <strong>Legal Notice:</strong> ClipDock is designed for personal archiving and authorized offline access only. Users must only download content they own or have explicit permission to download, and must respect each platform's Terms of Service and copyright laws.
+    </div>
+
+    <footer>
+      ClipDock by Sam &bull; Open Source under the MIT License
+    </footer>
+  </div>
+</body>
+</html>
