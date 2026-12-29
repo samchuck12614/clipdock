@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ClipDock — Multi-Platform Desktop Video Downloader</title>
-  <link rel="icon" href="/docs/assests/clipdock.ico" />
+  <title>ClipDock — Video Downloader for Windows &amp; Android</title>
+  <link rel="icon" href="assets/clipdock.ico" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
@@ -18,6 +18,7 @@
       --muted: #94a3b8;
       --purple: #8b5cf6;
       --blue: #2563eb;
+      --green: #10b981;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -38,7 +39,9 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 56px;
+      margin-bottom: 52px;
+      flex-wrap: wrap;
+      gap: 12px;
     }
     .nav-brand {
       display: flex;
@@ -62,7 +65,7 @@
     .nav-links a:hover { color: var(--text); }
     .hero {
       text-align: center;
-      padding: 40px 24px 48px;
+      padding: 42px 24px 48px;
       background: rgba(23, 31, 51, 0.72);
       border: 1px solid var(--border);
       border-radius: 24px;
@@ -70,10 +73,10 @@
       margin-bottom: 48px;
     }
     .hero-logo {
-      max-width: 400px;
+      max-width: 390px;
       width: 100%;
       height: auto;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
     .hero h1 {
       font-family: "Poppins", "Segoe UI", sans-serif;
@@ -84,7 +87,7 @@
     }
     .hero p {
       color: var(--muted);
-      max-width: 660px;
+      max-width: 680px;
       margin: 0 auto 28px;
       font-size: 16px;
     }
@@ -98,7 +101,7 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 13px 28px;
+      padding: 13px 26px;
       border-radius: 12px;
       background: linear-gradient(90deg, var(--purple), var(--blue));
       color: #fff;
@@ -110,6 +113,22 @@
       transition: transform 0.15s ease, filter 0.15s ease;
     }
     .btn-primary:hover { transform: translateY(-1px); filter: brightness(1.08); }
+    .btn-android {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 26px;
+      border-radius: 12px;
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      color: #a7f3d0;
+      font-family: "Poppins", "Segoe UI", sans-serif;
+      font-weight: 600;
+      font-size: 15px;
+      text-decoration: none;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .btn-android:hover { transform: translateY(-1px); background: rgba(16, 185, 129, 0.25); }
     .btn-secondary {
       display: inline-flex;
       align-items: center;
@@ -152,6 +171,12 @@
       gap: 18px;
       margin-bottom: 48px;
     }
+    .platform-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      margin-bottom: 48px;
+    }
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -165,9 +190,28 @@
       margin-bottom: 8px;
       color: #e2e8f0;
     }
-    .card p {
+    .card p, .card li {
       font-size: 14px;
       color: var(--muted);
+    }
+    .card ul {
+      padding-left: 18px;
+      margin-top: 8px;
+    }
+    .card li { margin-bottom: 4px; }
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      background: rgba(139, 92, 246, 0.18);
+      color: #d0bcff;
+    }
+    .badge-android {
+      background: rgba(16, 185, 129, 0.16);
+      color: #6ee7b7;
     }
     .legal {
       background: var(--surface);
@@ -189,28 +233,33 @@
   <div class="container">
     <nav>
       <a class="nav-brand" href="#">
-        <img src="/docs/assets/clipdock-icon.svg" alt="ClipDock" />
+        <img src="assets/clipdock-icon.svg" alt="ClipDock" />
         <span>ClipDock</span>
       </a>
       <div class="nav-links">
+        <a href="#platforms">Downloads</a>
         <a href="#features">Features</a>
-        <a href="https://github.com/sam/clipdock">GitHub</a>
-        <a href="https://github.com/sam/clipdock/releases/latest">Releases</a>
+        <a href="https://github.com/samchuck12614/clipdock">GitHub</a>
+        <a href="https://github.com/samchuck12614/clipdock/releases/latest">Releases</a>
       </div>
     </nav>
 
     <section class="hero">
-      <img class="hero-logo" src="/docs/assests/clipdock-logo-with-name.png" alt="ClipDock Logo" />
-      <h1>Download Video &amp; Audio Effortlessly on Windows</h1>
+      <img class="hero-logo" src="assets/clipdock-logo-with-name.png" alt="ClipDock Logo" />
+      <h1>Download Video &amp; Audio on Windows &amp; Android</h1>
       <p>
-        A fast, Fluent Windows 11 desktop downloader powered by yt-dlp and FFmpeg —
-        with 4K merging, MP3 extraction, playlists, and a self-healing auto-updater.
+        Fast, modern multi-platform video downloader powered by yt-dlp and FFmpeg —
+        with 4K merging, MP3 extraction, playlists, Share-to-Download on Android,
+        and a self-healing auto-updater.
       </p>
       <div class="cta-row">
-        <a class="btn-primary" href="https://github.com/sam/clipdock/releases/latest">
-          Download ClipDock for Windows
+        <a class="btn-primary" href="https://github.com/samchuck12614/clipdock/releases/latest">
+          Download for Windows
         </a>
-        <a class="btn-secondary" href="https://github.com/sam/clipdock#installation">
+        <a class="btn-android" href="https://github.com/samchuck12614/clipdock/releases/latest">
+          Download Android APK
+        </a>
+        <a class="btn-secondary" href="https://github.com/samchuck12614/clipdock#installation">
           View Source &amp; Docs
         </a>
       </div>
@@ -226,6 +275,32 @@
       </div>
     </section>
 
+    <h2 class="section-title" id="platforms">Available on Desktop &amp; Mobile</h2>
+    <section class="platform-grid">
+      <article class="card">
+        <span class="badge">WINDOWS 10 / 11</span>
+        <h3>ClipDock Desktop</h3>
+        <p>Built with Python, PySide6 Fluent Widgets, yt-dlp, and FFmpeg.</p>
+        <ul>
+          <li>Windows 11 Fluent Dark &amp; Light themes</li>
+          <li>Concurrent queue with pause, resume &amp; retry</li>
+          <li>Drag-and-drop URLs, clipboard detect &amp; tray alerts</li>
+          <li>Externalized yt-dlp with automatic rollback</li>
+        </ul>
+      </article>
+      <article class="card">
+        <span class="badge badge-android">ANDROID 7.0+ (UNIVERSAL APK)</span>
+        <h3>ClipDock Mobile</h3>
+        <p>Built with Kotlin, Jetpack Compose, Material 3, and youtubedl-android.</p>
+        <ul>
+          <li>Share links straight from YouTube, TikTok &amp; Instagram</li>
+          <li>Includes yt-dlp, FFmpeg &amp; optional Aria2c engine</li>
+          <li>Playlist checklist, batch URLs &amp; SQLite history</li>
+          <li>Signed v2/v3 universal APK (arm64, armv7, x86, x64)</li>
+        </ul>
+      </article>
+    </section>
+
     <h2 class="section-title" id="features">Built for Speed &amp; Reliability</h2>
     <section class="grid">
       <article class="card">
@@ -234,15 +309,15 @@
       </article>
       <article class="card">
         <h3>Self-Healing Engine</h3>
-        <p>yt-dlp stays outside the executable in %APPDATA%/ClipDock/engine, updates in the background, verifies with a self-test, and rolls back automatically on failure.</p>
+        <p>yt-dlp stays updated automatically on both Windows (%APPDATA%/ClipDock/engine) and Android (in-app updater), retrying once if a site changes its player format.</p>
       </article>
       <article class="card">
-        <h3>Playlists &amp; Concurrent Queue</h3>
-        <p>Inspect full playlists with a Select All checklist, queue batch links, and pause, resume, cancel, or retry concurrent downloads without freezing the UI.</p>
+        <h3>Playlists &amp; Smart Queue</h3>
+        <p>Inspect full playlists with a Select All checklist, queue batch links, and track live progress, speed, and ETA without freezing the interface.</p>
       </article>
       <article class="card">
-        <h3>Clipboard &amp; History</h3>
-        <p>Instant clipboard link detection, drag-and-drop URLs, Windows 11 Dark/Light Fluent themes, system tray alerts, and a searchable SQLite download history.</p>
+        <h3>History &amp; Dark / Light Themes</h3>
+        <p>Instant clipboard link detection, purple-to-blue Fluent styling that follows your system theme, and a searchable SQLite download history with one-tap open and share.</p>
       </article>
     </section>
 
@@ -251,7 +326,7 @@
     </div>
 
     <footer>
-      ClipDock by Sam &bull; Open Source under the MIT License
+      ClipDock by Sam &bull; Windows &amp; Android &bull; Open Source
     </footer>
   </div>
 </body>
