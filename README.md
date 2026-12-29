@@ -1,7 +1,7 @@
 # ClipDock
 
 <p align="center">
-  <img src="docs/assets/clipdock-logo-with-name.png" alt="ClipDock Logo" width="420">
+  <img src="docs/assests/clipdock-logo-with-name.png" alt="ClipDock Logo" width="420">
 </p>
 
 <p align="center">
