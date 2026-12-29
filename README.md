@@ -1,43 +1,40 @@
 # ClipDock
 
 <p align="center">
-  <img src="/docs/assests/clipdock-logo-with-name.png" alt="ClipDock Logo" width="420">
+  <img src="docs/assets/clipdock-logo-with-name.png" alt="ClipDock Logo" width="420">
 </p>
 
 <p align="center">
-  **Download. Organize. Keep it simple.**
+  <strong>Download. Organize. Keep it simple.</strong>
 </p>
 
 <p align="center">
-  A modern, multi-platform video downloader for Windows.
+  A modern, multi-platform video downloader for <strong>Windows</strong> and <strong>Android</strong>.
   <br>
-  Built with Python, PySide6 and yt-dlp.
+  Built with Python (PySide6), Kotlin (Jetpack Compose), yt-dlp, and FFmpeg.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-2563EB?style=for-the-badge" alt="Windows">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-2563EB?style=for-the-badge&logo=windows" alt="Windows">
+  <img src="https://img.shields.io/badge/Android-7.0%2B%20APK-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android">
   <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Kotlin-Compose-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
   <img src="https://img.shields.io/badge/Engine-yt--dlp-8B5CF6?style=for-the-badge" alt="yt-dlp">
-  <img src="https://img.shields.io/badge/Status-Early%20Development-orange?style=for-the-badge" alt="Development">
 </p>
 
 ---
 
 ## About ClipDock
 
-**ClipDock** is a modern Windows desktop application designed to make downloading and managing online video content straightforward.
+**ClipDock** is a modern cross-platform video downloader for **Windows Desktop** and **Android Mobile**, designed to make downloading and managing online media straightforward.
 
-Powered by [yt-dlp](https://github.com/yt-dlp/yt-dlp), ClipDock aims to bring support for hundreds of websites into one clean, intuitive desktop experience.
+Powered by [yt-dlp](https://github.com/yt-dlp/yt-dlp) and [FFmpeg](https://ffmpeg.org/), ClipDock brings support for 1,000+ websites into one clean, unified experience across your PC and phone.
 
-Instead of relying on multiple websites, command-line tools or browser extensions, ClipDock provides a centralized interface for video downloads, format selection, download queues and download history.
+**ClipDock by Sam** — A practical tool designed for everyday use.
 
-Built with a focus on usability, performance, reliability and privacy.
-
-**ClipDock by Sam** — A practical desktop tool designed for everyday use.
+---
 
 ## Features
-
-ClipDock is being developed with the following capabilities:
 
 ### Multi-platform downloads
 - YouTube
@@ -47,224 +44,171 @@ ClipDock is being developed with the following capabilities:
 - Twitter / X
 - Reddit
 - Vimeo
-- Hundreds of additional websites supported by yt-dlp
+- 1,000+ additional websites supported by `yt-dlp`
 
 *Actual availability depends on yt-dlp extractor support and each platform's restrictions.*
 
 ### Video and audio options
 - Multiple video resolutions:
-  - 360p
-  - 480p
-  - 720p
-  - 1080p
-  - 1440p
-  - 4K (when available)
-- Best available video and audio merging.
-- Audio-only downloads.
-- MP3 output with 192 kbps and 320 kbps options.
-- Optional subtitle downloads.
-- Optional thumbnail embedding.
+  - 360p, 480p, 720p, 1080p, 1440p, and 4K (when available)
+- Best available video and audio merging via FFmpeg
+- Audio-only downloads with **MP3 (192 kbps / 320 kbps)**
+- Optional subtitle downloads and embedding
+- Optional thumbnail embedding
 
 ### Download management
-- Multiple URL input.
-- Playlist information and video selection.
-- Download queue.
-- Download progress, speed and estimated remaining time.
-- Pause, resume and cancel controls.
-- Configurable concurrent downloads.
-- Retry failed downloads.
+- Multiple / batch URL input
+- Playlist information and **Select All** checklist
+- Download queue with live progress, speed, and ETA
+- Pause, resume, cancel, and retry controls (Windows)
+- Cancel, retry, and completion notifications (Android)
+- Configurable concurrent downloads (Windows) and optional **Aria2c** acceleration (Android)
 
-### Modern desktop experience
-- Windows 11-inspired Fluent interface.
-- Dark and light themes.
-- Purple-to-blue accent gradient.
-- Download history powered by SQLite.
-- Clipboard URL detection.
-- Drag-and-drop URL support.
-- Windows system tray integration.
-- Desktop download notifications.
+### Windows Desktop Experience
+- Windows 11-inspired Fluent interface (`PySide6-Fluent-Widgets`)
+- Dark, Light, and System themes with purple-to-blue accent gradient (`#8B5CF6` → `#2563EB`)
+- Searchable download history powered by SQLite
+- Clipboard URL detection & drag-and-drop URL support
+- Windows system tray integration & desktop notifications
+- Externalized `yt-dlp` in `%APPDATA%\ClipDock\engine\` with backup, self-test, and automatic rollback
 
-### Engine and reliability
-- yt-dlp engine management.
-- Automatic engine update checks.
-- Backup and rollback support for engine updates.
-- FFmpeg detection and setup.
-- Browser cookie integration (optional).
-- User-friendly error messages.
-- Rotating application logs.
+### Android Mobile Experience (`app-release.apk`)
+- Native **Kotlin + Jetpack Compose + Material 3** interface
+- **Share-to-ClipDock**: share links directly from YouTube, TikTok, Instagram, and browsers
+- Clipboard auto-detect banner
+- In-app `yt-dlp` updater with offline detection and one-time retry on extractor/403 errors
+- Bundled `yt-dlp`, `FFmpeg`, and `Aria2c` via `youtubedl-android`
+- Searchable SQLite history with **Open**, **Share** (`FileProvider`), **Re-download**, and **Delete**
+- **Universal signed APK** (v2 + v3 signatures, Android 7.0+ / `minSdk 24`, `targetSdk 35`, all 4 CPU types: `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`)
+
+---
 
 ## Screenshots
 
-Screenshots will be added as the interface develops.
-
-| Download | Queue |
+| Download (Windows) | Queue (Windows) |
 |---|---|
 | Screenshot coming soon | Screenshot coming soon |
 
-| History | Settings |
+| History (Windows) | Settings (Windows) |
 |---|---|
 | Screenshot coming soon | Screenshot coming soon |
 
-
+---
 
 ## Installation
 
-### Option 1: Windows installer
+### Windows Desktop
 
-Download the latest available installer from the GitHub Releases page.
+#### Option 1: Windows Installer / Portable Build
+Download the latest Windows release from the [ClipDock Releases](https://github.com/samchuck12614/clipdock/releases/latest) page, run the installer (or extract the portable archive), and launch **ClipDock**.
 
-[View ClipDock Releases](../../releases)
-
-Run the installer and follow the setup instructions.
-
-*An installer will be provided once the first packaged release is ready.*
-
-### Option 2: Run from source
-
-**Requirements**
-
-- Windows 10 or Windows 11.
-- Python 3.11 or newer.
-- Git (optional).
-- FFmpeg (required for merging separate video/audio streams and certain post-processing tasks).
-
-**1. Clone the repository**
+#### Option 2: Run from source
+**Requirements:** Windows 10/11, Python 3.11+, FFmpeg (auto-downloaded if missing).
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/ClipDock.git
-cd ClipDock
-```
+git clone https://github.com/samchuck12614/clipdock.git
+cd clipdock
 
-**2. Create a virtual environment**
-
-```powershell
-py -3.11 -m venv .venv
-```
-
-**3. Activate the environment**
-
-```powershell
+python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-```
 
-**4. Install dependencies**
-
-```powershell
 python -m pip install --upgrade pip
 pip install -r requirements.txt
-```
 
-**5. Start ClipDock**
-
-```powershell
+# Launch desktop UI
 python -m app.main
 ```
 
+### Android Mobile (`.apk`)
+
+#### Option 1: Install the APK (Recommended)
+1. Download **`app-release.apk`** from the [ClipDock Releases](https://github.com/samchuck12614/clipdock/releases/latest) page.
+2. Uninstall any older debug copy of ClipDock if installed.
+3. Tap `app-release.apk` on your phone, enable **Install unknown apps** if prompted, and tap **Install**.
+4. *(If Google Play Protect warns about an unknown developer, tap **More details → Install anyway**.)*
+
+#### Option 2: Build Android from source
+1. Open the **`ClipDock-Android`** project in **Android Studio**.
+2. Wait for **Gradle Sync** (`Gradle 9.6.0`) to finish.
+3. Build via **Build → Generate App Bundles or APKs → Generate APKs** (or run `gradle assembleRelease`).
+4. Output APK: `app\build\outputs\apk\release\app-release.apk`.
+
+---
+
 ## Development
 
-ClipDock follows a modular architecture to keep the download engine, application logic and user interface independent.
-
-Development priorities include:
-
-- Reliable download processing.
-- Non-blocking background operations.
-- Safe engine updates and rollback.
-- Consistent UI components and theming.
-- Maintainable code and type hints.
-- Unit testing of core functionality.
-
-### Running tests
-
+### Running Windows unit tests
 ```powershell
-pytest -v
+.\.venv\Scripts\python.exe -m pytest -v
 ```
 
-## Application Data and Privacy
+### Application Data and Privacy
+- **Windows**: configuration, history, logs, and engine files are stored under `%APPDATA%\ClipDock\` (never written to `Program Files`).
+- **Android**: downloaded media is saved to `Downloads/ClipDock` (configurable in Settings), with history and settings stored privately in app storage.
+- Browser cookies (optional on Windows) are used strictly for the user's explicitly configured authenticated downloads.
 
-ClipDock is designed to keep application data in the current Windows user's profile.
-
-Configuration, download history, logs and engine files are stored under:
-
-```text
-%APPDATA%\ClipDock\
-```
-
-The application does not require writing application data into the Windows Program Files directory.
-
-Browser cookies, when enabled, are used only for the user's explicitly configured authenticated download operations. Handle authenticated sessions carefully and never share exported cookies.
+---
 
 ## Legal Disclaimer
 
-ClipDock is a third-party application and is not affiliated with, endorsed by or officially connected to YouTube, TikTok, Instagram, Facebook, X, Reddit, Vimeo or any other supported platform.
+ClipDock is a third-party application and is not affiliated with, endorsed by, or officially connected to YouTube, TikTok, Instagram, Facebook, X, Reddit, Vimeo, or any other supported platform.
 
-Users are solely responsible for ensuring that their downloads comply with applicable copyright laws, platform Terms of Service and other relevant regulations.
+Users are solely responsible for ensuring that their downloads comply with applicable copyright laws, platform Terms of Service, and other relevant regulations.
 
 **Only download content that you own or have explicit permission to download.**
 
-ClipDock does not encourage copyright infringement, unauthorized redistribution or bypassing access restrictions.
+ClipDock does not encourage copyright infringement, unauthorized redistribution, or bypassing access restrictions.
+
+---
 
 ## Licensing
 
-ClipDock's source code is distributed under the **GNU General Public License v3.0 or later (GPL-3.0-or-later)** when using the GPL-licensed Fluent Widgets dependency.
+ClipDock's Windows desktop source code is distributed under the **GNU General Public License v3.0 or later (GPL-3.0-or-later)** when distributed with the GPL-licensed Fluent Widgets dependency.
 
 Third-party components retain their respective licenses:
+- [Python](https://www.python.org/) — PSF License
+- [PySide6](https://doc.qt.io/qtforpython-6/) — LGPLv3 / GPLv3
+- [PySide6-Fluent-Widgets](https://github.com/zhiyiYo/PyQt-Fluent-Widgets) — GPLv3 (commercial license available)
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp) — Unlicense
+- [FFmpeg](https://ffmpeg.org/) — LGPL / GPL
+- [youtubedl-android](https://github.com/junkfood02/youtubedl-android) — GPLv3
+- [Jetpack Compose](https://developer.android.com/compose) & [Coil](https://coil-kt.github.io/coil/) — Apache 2.0
 
-- [Python](https://www.python.org/) — PSF License.
-- [PySide6](https://doc.qt.io/qtforpython-6/) — LGPLv3/GPLv3/commercial licensing options, depending on distribution and configuration.
-- [PySide6-Fluent-Widgets](https://github.com/zhiyiYo/PyQt-Fluent-Widgets) — GPLv3 for non-commercial use; commercial licensing is available from its developer.
-- [yt-dlp](https://github.com/yt-dlp/yt-dlp) — Unlicense, with additional third-party licenses for certain bundled components.
-- [FFmpeg](https://ffmpeg.org/) — LGPL or GPL depending on build configuration and enabled components.
-
-See the respective projects for complete licensing requirements.
+---
 
 ## Roadmap
 
-- [x] Project identity and branding.
-- [x] Initial project architecture planning.
-- [ ] Core yt-dlp download engine.
-- [ ] Video and audio format selection.
-- [ ] Playlist and batch downloads.
-- [ ] Automatic engine updater.
-- [ ] FFmpeg detection and setup.
-- [ ] Modern Fluent desktop interface.
-- [ ] Download queue and history.
-- [ ] Dark and light themes.
-- [ ] Windows installer.
-- [ ] GitHub Actions release automation.
-- [ ] GitHub Pages landing page.
+- [x] Project identity and branding
+- [x] Core `yt-dlp` download engine (Windows & Android)
+- [x] Video and audio format selection (360p–4K, MP3 192/320 kbps)
+- [x] Playlist and batch downloads
+- [x] Automatic engine updater with rollback (Windows) & retry (Windows + Android)
+- [x] FFmpeg detection and auto-setup
+- [x] Modern Fluent desktop interface (Windows)
+- [x] Jetpack Compose mobile interface (Android)
+- [x] Download queue and SQLite history
+- [x] Dark, Light, and System themes
+- [x] Signed universal Android APK (`v1.0.0`)
+- [x] PyInstaller Windows build & Inno Setup script
+- [x] GitHub Actions release automation
+- [x] GitHub Pages landing page
+- [ ] Add live screenshots for Windows and Android
 
-## Contributions
-
-Contributions, bug reports and suggestions are welcome.
-
-If you find an issue or have an idea for improvement:
-
-1. Open a GitHub issue.
-2. Describe the problem or proposed feature.
-3. Include relevant logs or reproduction steps.
-4. Submit a pull request if you have implemented a fix.
-
-Please review the project's contribution and licensing requirements before submitting code.
+---
 
 ## Acknowledgements
 
-ClipDock is made possible by open-source projects and their contributors, especially:
-
+ClipDock is made possible by open-source projects and their contributors:
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp)
 - [FFmpeg](https://ffmpeg.org/)
 - [Qt for Python](https://doc.qt.io/qtforpython-6/)
 - [PySide6-Fluent-Widgets](https://github.com/zhiyiYo/PyQt-Fluent-Widgets)
-
-Thank you to everyone maintaining the tools and libraries that make projects like ClipDock possible.
+- [youtubedl-android](https://github.com/junkfood02/youtubedl-android)
 
 ---
 
 <p align="center">
-  **ClipDock by Sam**
+  <strong>ClipDock by Sam</strong>
   <br>
   Download. Organize. Keep it simple.
-</p>
-
-<p align="center">
-  Made with Python and a focus on simplicity.
 </p>
