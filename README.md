@@ -15,11 +15,25 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-2563EB?style=for-the-badge&logo=windows" alt="Windows">
-  <img src="https://img.shields.io/badge/Android-7.0%2B%20APK-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android">
-  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Kotlin-Compose-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
-  <img src="https://img.shields.io/badge/Engine-yt--dlp-8B5CF6?style=for-the-badge" alt="yt-dlp">
+  <a href="https://github.com/samchuck12614/clipdock/releases/latest/download/ClipDock-Setup.exe">
+    <img src="https://img.shields.io/badge/Download%20for%20Windows-ClipDock--Setup.exe-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows">
+  </a>
+  &nbsp;
+  <a href="https://github.com/samchuck12614/clipdock/releases/latest/download/app-release.apk">
+    <img src="https://img.shields.io/badge/Download%20for%20Android-app--release.apk-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android">
+  </a>
+  &nbsp;
+  <a href="https://github.com/samchuck12614/clipdock/releases/latest">
+    <img src="https://img.shields.io/badge/All%20Releases-GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="All Releases">
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-2563EB?style=flat-square" alt="Windows">
+  <img src="https://img.shields.io/badge/Android-7.0%2B%20APK-10B981?style=flat-square" alt="Android">
+  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Kotlin-Compose-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Engine-yt--dlp-8B5CF6?style=flat-square" alt="yt-dlp">
 </p>
 
 ---
@@ -72,7 +86,7 @@ Powered by [yt-dlp](https://github.com/yt-dlp/yt-dlp) and [FFmpeg](https://ffmpe
 - Windows system tray integration & desktop notifications
 - Externalized `yt-dlp` in `%APPDATA%\ClipDock\engine\` with backup, self-test, and automatic rollback
 
-### Android Mobile Experience (`app-release.apk`)
+### Android Mobile Experience (`ClipDock.apk`)
 - Native **Kotlin + Jetpack Compose + Material 3** interface
 - **Share-to-ClipDock**: share links directly from YouTube, TikTok, Instagram, and browsers
 - Clipboard auto-detect banner
@@ -122,7 +136,7 @@ python -m app.main
 ### Android Mobile (`.apk`)
 
 #### Option 1: Install the APK (Recommended)
-1. Download **`app-release.apk`** from the [ClipDock Releases](https://github.com/samchuck12614/clipdock/releases/latest) page.
+1. Download **`ClipDock-setup.apk`** from the [ClipDock Releases](https://github.com/samchuck12614/clipdock/releases/latest) page.
 2. Uninstall any older debug copy of ClipDock if installed.
 3. Tap `app-release.apk` on your phone, enable **Install unknown apps** if prompted, and tap **Install**.
 4. *(If Google Play Protect warns about an unknown developer, tap **More details → Install anyway**.)*
